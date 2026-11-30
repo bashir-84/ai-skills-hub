@@ -37,6 +37,21 @@
         "skills/user-flow-specs/terminology.md"
       ],
       "status": "approved"
+    },
+    {
+      "id": "frontend-design",
+      "summary": "Design distinctive frontend interfaces with deliberate visual direction and typography",
+      "source": "https://github.com/anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "main_file": "skills/frontend-design/SKILL.md",
+      "license": "Apache-2.0",
+      "dependencies": [],
+      "required_files": [
+        "skills/frontend-design/LICENSE.txt",
+        "skills/frontend-design/SKILL.md"
+      ],
+      "status": "approved",
+      "source_path": "skills/frontend-design"
     }
   ]
 }
