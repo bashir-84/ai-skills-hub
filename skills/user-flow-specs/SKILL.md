@@ -24,6 +24,6 @@ Use this package for requirements, flow selection and ordering, drafting, and th
 3. For each approved flow, copy [`SPEC-TEMPLATE.md`](SPEC-TEMPLATE.md) to `flow-specs/NN-kebab-title.md`. Trace it to requirements with `**Covers:** R#` and update `flow-specs/SCREENS.md` in the same pass.
 4. Consider ideal, empty, loading, partial, and error states for each key screen. Put applicable non-ideal states in the Edge Cases table.
 5. Review one spec at a time with the stakeholder. Record unresolved choices explicitly and reconcile conflicts with previously reviewed specs before continuing.
-6. If Node.js is available, run `node <skill-base-dir>/validate-flow-specs.js <path-to-flow-specs-dir>` after a draft and after each review edit session. The linter is advisory; fix structural issues and judge warnings in context.
+6. Review the four labels, required sections, requirement coverage, screen inventory, and relative links manually. Do not execute the archived validator in this repository test edition.
 
-Read [`terminology.md`](terminology.md) when definitions, red routes, UI Stack guidance, or methodology grounding are needed. The complete upstream instructions are retained at [`reference/upstream-SKILL.md`](reference/upstream-SKILL.md) for provenance and for lifecycle details outside this reduced workflow.
+Read [`terminology.md`](terminology.md) when definitions, red routes, UI Stack guidance, or methodology grounding are needed. Source provenance and excluded upstream behavior are documented in [`SOURCE.md`](SOURCE.md).

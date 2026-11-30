@@ -2,30 +2,23 @@
   "skills": [
     {
       "id": "impeccable-critique",
-      "summary": "نقد ساختاریافتهٔ رابط کاربری با امتیازدهی اکتشافی، بررسی پرسونا و شواهد مرورگر",
+      "summary": "نقد ایستای رابط کاربری با امتیازدهی اکتشافی و بررسی پرسونا، بدون engine یا Hook",
       "source": "https://github.com/pbakaus/impeccable",
       "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
       "main_file": "skills/impeccable-critique/SKILL.md",
       "license": "Apache-2.0",
       "dependencies": [
-        "Impeccable engine 0.1.33 (checksum-pinned; not executed during review)",
-        "browser automation for viewable web targets",
-        "two isolated sub-agents for a full web critique; documented degraded fallback otherwise",
-        "POSIX sh or Windows cmd; curl/wget only when the engine must be downloaded"
+        "browser or screenshot tooling (optional; only when already available)"
       ],
       "required_files": [
         "skills/impeccable-critique/SKILL.md",
         "skills/impeccable-critique/SOURCE.md",
         "skills/impeccable-critique/LICENSE",
         "skills/impeccable-critique/NOTICE.md",
-        "skills/impeccable-critique/reference/critique.md",
-        "skills/impeccable-critique/reference/critique-rubric.md",
-        "skills/impeccable-critique/scripts/impeccable",
-        "skills/impeccable-critique/scripts/impeccable.cmd",
-        "skills/impeccable-critique/scripts/VERSION",
-        "skills/impeccable-critique/scripts/engine-checksums.txt"
+        "skills/impeccable-critique/reference/critique-static.md",
+        "skills/impeccable-critique/reference/critique-rubric.md"
       ],
-      "status": "pending"
+      "status": "approved"
     },
     {
       "id": "user-flow-specs",
@@ -34,18 +27,14 @@
       "commit": "6efa6f0a40362cc2a3882efd2208bdcb4c50856c",
       "main_file": "skills/user-flow-specs/SKILL.md",
       "license": "MIT",
-      "dependencies": [
-        "Node.js (optional; required only for validate-flow-specs.js)"
-      ],
+      "dependencies": [],
       "required_files": [
         "skills/user-flow-specs/SKILL.md",
         "skills/user-flow-specs/SOURCE.md",
         "skills/user-flow-specs/LICENSE",
         "skills/user-flow-specs/SPEC-TEMPLATE.md",
         "skills/user-flow-specs/REQUIREMENTS-TEMPLATE.md",
-        "skills/user-flow-specs/terminology.md",
-        "skills/user-flow-specs/validate-flow-specs.js",
-        "skills/user-flow-specs/reference/upstream-SKILL.md"
+        "skills/user-flow-specs/terminology.md"
       ],
       "status": "approved"
     }

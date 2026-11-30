@@ -5,13 +5,12 @@
 - Upstream Codex skill path: `.agents/skills/impeccable/SKILL.md`
 - Selected upstream workflow paths: `.agents/skills/impeccable/reference/critique.md` and `.agents/skills/impeccable/reference/critique-rubric.md`
 - Upstream version: `4.12.1`
-- Engine version pinned by the source: `0.1.33`
+- Engine version pinned by the source: `0.1.33` (not included in this static edition)
 - License: Apache-2.0; the upstream `LICENSE` and `NOTICE.md` are included unchanged.
 
-## Required tools and environment-specific behavior
+## Upstream environment-specific behavior
 
-- The POSIX launcher needs `sh`; the Windows launcher needs `cmd.exe`.
-- The critique helper requires the self-contained Impeccable engine. If it is absent, the launcher can use `curl` or `wget` to download the version-pinned binary and verifies it against `scripts/engine-checksums.txt`.
+- The full upstream critique helper requires the self-contained Impeccable engine. Its launcher can download a version-pinned binary.
 - A complete web critique expects browser automation and two isolated sub-agents. It defines a labeled degraded single-context fallback when sub-agents are unavailable or declined.
 - Web detector and overlay steps apply to HTML/web surfaces. Native iOS, Android, and adaptive surfaces use design review only. Electron, NW.js, CEF, and WebView2 use CDP; Tauri on macOS/Linux cannot use that CDP path.
 - Snapshot persistence writes under `.impeccable/critique/` in the reviewed project when writable.
@@ -19,15 +18,15 @@
 
 ## Included files and reference closure
 
-`SKILL.md` loads `reference/critique.md`. That file directly links only to `reference/critique-rubric.md`; the rubric links back to `critique.md`. The critique commands use the launcher plus `VERSION` and `engine-checksums.txt`. The upstream Codex entry file had SHA-256 `fcb4000d8e3f96133b70a06000004588c96b0b5fe53249da49fb0f8b0d5ae07d`; it is not copied because its links target the many out-of-scope workflows omitted from this reduced package.
+`SKILL.md` loads the local `reference/critique-static.md`; that guide loads `reference/critique-rubric.md` only when detailed scoring is needed. The upstream Codex entry file had SHA-256 `fcb4000d8e3f96133b70a06000004588c96b0b5fe53249da49fb0f8b0d5ae07d`; it is not copied because its links target many omitted workflows.
 
 ## Local changes
 
 1. Replaced the broad upstream entry skill with a small `impeccable-critique` wrapper that exposes only critique.
-2. Replaced hard-coded `.agents/skills/impeccable/scripts/impeccable` occurrences in `reference/critique.md` with the portable `<skill-base-dir>/scripts/impeccable` placeholder.
-3. Omitted the broad upstream entry file and unrelated build, edit, Hook, Live Mode, agent-definition, and reference files so no retained Markdown link points to an omitted file.
-4. Copied the launchers and checksum metadata but did not execute them or download the engine.
+2. Replaced the engine-backed `critique.md` with `critique-static.md`, a read-only assessment workflow derived from its Assessment A and reporting sections.
+3. Omitted the broad upstream entry file, engine launcher, detector, persistence helper, Hook, Live Mode, downloads, agent definitions, and unrelated references.
+4. Retained the upstream critique rubric, changing only its backlink from `critique.md` to `critique-static.md` so the reduced package has no broken reference.
 
 ## Review status
 
-`pending`: the source and Apache-2.0 obligations are clear, and the reference closure has been checked. The runtime remains pending because the checksum-pinned engine was intentionally not downloaded or executed in this review.
+`approved`: the static edition has no executable or downloaded dependency, its Apache-2.0 attribution is included, and all retained references resolve locally. It does not claim parity with the full engine-backed critique.

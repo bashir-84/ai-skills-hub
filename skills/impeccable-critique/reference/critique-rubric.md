@@ -1,6 +1,6 @@
 # Critique rubric
 
-Assessment A's rubric in [critique.md](critique.md): cognitive load, the heuristic scores, and personas. The score bands and P0 to P3 severity stay in critique.md, where the report uses them.
+Use this rubric with [critique-static.md](critique-static.md) for cognitive load, heuristic scores, and persona selection. The static workflow defines the score bands and P0 to P3 severity used in its report.
 
 ### Cognitive Load Assessment
 
